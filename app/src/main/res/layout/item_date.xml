@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="60dp"
+    android:layout_height="90dp"
+    android:gravity="center"
+    android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvDayLetter"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="S"
+        android:textSize="16sp"
+        android:textColor="@color/colorOnBackground"
+        android:layout_marginBottom="6dp"/>
+
+    <TextView
+        android:id="@+id/tvDayNumber"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="5"
+        android:textSize="18sp"
+        android:background="@drawable/bg_date_normal"/>
+</LinearLayout>

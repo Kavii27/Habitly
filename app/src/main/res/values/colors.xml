@@ -1,0 +1,16 @@
+<resources>
+
+    <color name="colorPrimary">#F8BBD0</color>
+    <color name="colorPrimaryVariant">#F48FB1</color>
+    <color name="colorSecondary">#F06292</color>
+    <color name="colorSecondaryVariant">#EC407A</color>
+    <color name="colorAccent">#FF6F61</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorOnSurface">#212121</color>
+
+    <color name="colorBackground">#FFF5F7</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnAccent">#FFFFFF</color>
+    <color name="colorOnBackground">#212121</color>
+</resources>

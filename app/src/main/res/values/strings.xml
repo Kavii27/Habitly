@@ -1,0 +1,82 @@
+<resources>
+    <string name="app_name">habitly</string>
+
+    <!-- Bottom Navigation -->
+    <string name="home">Home</string>
+    <string name="todo">To Do</string>
+    <string name="mood">Mood</string>
+    <string name="hydration">Hydration</string>
+
+    <!-- Home Fragment -->
+    <string name="today">Today</string>
+    <string name="wellness_overview">Your wellness overview</string>
+    <string name="todays_habits">Today\'s Habits</string>
+    <string name="habits_completed">%1$d of %2$d habits completed</string>
+    <string name="habit_percentage">%1$d%%</string>
+    <string name="mood_trend_7_days">Mood Trend (7 Days)</string>
+    <string name="no_mood_entries">No mood entries yet</string>
+    <string name="todays_hydration">Today\'s Hydration</string>
+    <string name="hydration_amount">%1$dml</string>
+    <string name="hydration_goal">Goal: %1$dml</string>
+
+    <!-- Hydration Fragment -->
+    <string name="todays_goal">Today\'s Goal</string>
+    <string name="drink_ml">Drink %1$dml</string>
+    <string name="water_drop_icon">Water drop icon</string>
+    <string name="water_schedules">Water Schedules</string>
+    <string name="no_schedules">No schedules yet.\nTap + to add your first water reminder!</string>
+    <string name="add_water_schedule">Add water schedule</string>
+
+    <!-- Mood Fragment -->
+    <string name="december_2022">December 2022</string>
+    <string name="prev_month">◀</string>
+    <string name="next_month">▶</string>
+    <string name="day_sun">Sun</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="add_todays_mood">Add Today\'s Mood</string>
+
+    <!-- ToDo Fragment -->
+    <string name="date_header">05 October 2025</string>
+    <string name="add_habit">Add Habit</string>
+
+    <!-- Add Schedule Dialog -->
+    <string name="add_water_schedule_title">Add Water Schedule</string>
+    <string name="select_time">Select Time</string>
+    <string name="water_amount_ml">Water Amount (ml)</string>
+    <string name="enter_amount_hint">Enter amount in ml</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <!-- Mood Dialog -->
+    <string name="how_are_you_feeling">How are you feeling?</string>
+    <string name="delete">Delete</string>
+
+    <!-- Item Habit -->
+    <string name="habit_emoji_default">🌞</string>
+    <string name="habit_name_default">Wake up early</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+
+    <!-- Item Date (Hydration) -->
+    <string name="day_of_week_default">MON</string>
+    <string name="day_of_month_default">15</string>
+    <string name="month_default">Oct</string>
+
+    <!-- Item Mood -->
+    <string name="mood_default">Mood</string>
+
+    <!-- Item Water Schedule -->
+    <string name="schedule_time_default">08:00 AM</string>
+    <string name="schedule_amount_default">250ml</string>
+    <string name="delete_schedule">Delete schedule</string>
+
+    <!-- Item Date  -->
+    <string name="day_letter_default">S</string>
+    <string name="day_number_default">5</string>
+
+</resources>
